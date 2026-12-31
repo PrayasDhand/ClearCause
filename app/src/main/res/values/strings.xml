@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">ClearClause</string>
+    <string name="app_tagline">Multimodal Fine-Print &amp; Hidden-Fee Auditor</string>
+
+    <string name="nav_audit">Audit Studio</string>
+    <string name="nav_history">History</string>
+
+    <string name="engine_demo_label">Demo Simulator</string>
+    <string name="engine_live_label">Live Gemini</string>
+    <string name="xray_button_label">X-Ray</string>
+
+    <string name="settings_title">AI Engine &amp; Model Config</string>
+    <string name="settings_subtitle">Works fully offline in Demo Simulator. Add a Gemini API key anytime to switch to live multimodal function calling.</string>
+    <string name="settings_mode_label">Execution Mode</string>
+    <string name="settings_model_label">Gemini Model</string>
+    <string name="settings_api_key_label">Gemini API Key (Optional)</string>
+    <string name="settings_api_key_hint">AIza…</string>
+    <string name="settings_save">Save &amp; Apply</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_clear_key">Clear Key</string>
+
+    <string name="intake_title">Audit Any Offer or Receipt</string>
+    <string name="intake_subtitle">Scan a receipt, pick a screenshot/PDF, or paste fine print to expose hidden fees and true effective APR.</string>
+    <string name="action_camera">Camera</string>
+    <string name="action_image">Screenshot</string>
+    <string name="action_pdf">PDF</string>
+    <string name="text_input_label">Loan SMS, EMI offer, or receipt text</string>
+    <string name="text_input_placeholder">Paste offer terms here (e.g., ₹64,990 No-Cost EMI 9m @ 15% + ₹1,999 fee)…</string>
+    <string name="run_audit_button">Run Supervisor Audit</string>
+    <string name="auditing_button">Orchestrating Agents…</string>
+    <string name="samples_section_title">1-Tap FinTech Trap Demos (No API Key Needed)</string>
+    <string name="attached_prefix">Attached:</string>
+    <string name="clear_attachment">Remove</string>
+
+    <string name="pipeline_title">Supervisor Agent Pipeline</string>
+    <string name="fallback_notice">Live API unavailable or unconfigured — gracefully fell back to Deterministic Simulator.</string>
+
+    <string name="verdict_fair">FAIR &amp; TRANSPARENT</string>
+    <string name="verdict_hidden_fee">HIDDEN FEE DETECTED</string>
+    <string name="verdict_predatory">HIGH-COST / PREDATORY TRAP</string>
+    <string name="metric_hidden_cost">Hidden Cost Exposed</string>
+    <string name="metric_effective_apr">True Effective APR</string>
+    <string name="metric_total_outflow">Actual Total Outflow</string>
+    <string name="metric_gst_or_fx">GST / FX Markup</string>
+    <string name="section_red_flags">Detected Fine-Print Traps</string>
+    <string name="section_math_proof">Deterministic Kotlin Math Proof</string>
+    <string name="section_recommendation">Smart Action Advice</string>
+    <string name="inspect_xray_button">Inspect Agent X-Ray &amp; Evals</string>
+
+    <string name="history_title">Audit History</string>
+    <string name="history_empty_title">No Audits Saved Yet</string>
+    <string name="history_empty_subtitle">Run any 1-tap demo or scan an offer in Audit Studio to store verified breakdowns locally.</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_delete">Delete audit</string>
+
+    <string name="xray_title">Agent X-Ray &amp; Observability</string>
+    <string name="xray_tab_trace">Live Trajectory</string>
+    <string name="xray_tab_evals">Evals &amp; Drift Lab</string>
+    <string name="xray_empty">Run an audit first to inspect supervisor/sub-agent spans, token usage, and latency.</string>
+    <string name="xray_total_latency">Total Latency</string>
+    <string name="xray_total_tokens">Total Tokens</string>
+    <string name="xray_est_cost">Est. Cost</string>
+    <string name="eval_header">Golden Dataset Regression &amp; Drift Gate</string>
+    <string name="eval_subtitle">Validates Supervisor routing, deterministic tool-call accuracy, math groundedness, and latency/token drift against baseline thresholds.</string>
+    <string name="eval_run_button">Run Golden Eval Suite</string>
+    <string name="eval_running">Evaluating 3 Golden Cases…</string>
+    <string name="eval_pass_rate">Pass Rate</string>
+    <string name="eval_avg_latency">Avg Latency</string>
+    <string name="eval_drift_status">Drift Gate</string>
+</resources>
